@@ -1,4 +1,5 @@
 {
+  "homepage": "https://RahulPawar140.github.io/Pokemon-Battle-Arena",
   "name": "pokemon-battle-arena",
   "private": true,
   "version": "0.0.0",
@@ -6,8 +7,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "axios": "^1.18.0",
